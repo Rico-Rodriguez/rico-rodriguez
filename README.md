@@ -1,110 +1,24 @@
-<!-- HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:0d1117&height=3"/>
+# Rico Rodriguez
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=220&text=RICO&fontAlign=50&fontAlignY=55&fontSize=120&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20Engineer%20%20%C2%B7%20%20Cloud%20Architect&descAlignY=80&descSize=16&descAlign=50"/>
-</div>
+Software engineer. I build and ship my own products — games, audio tools, and small web apps.
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=D4FF00&center=true&vCenter=true&width=600&lines=Building+systems+that+don't+fail.;Zero+downtime.+Zero+fluff.;High-availability+cloud+infrastructure.;Code+that+works+under+pressure." alt="Typing SVG" />
-</div>
+## Featured projects
 
-<br>
+**[Gravelight](https://github.com/Rico-Rodriguez/critter-clash)** — A portrait, one-thumb action game for phones, built in Godot 4.7. Short hunts, Diablo-style loot, and Old School RuneScape skills. The repo is still named `critter-clash`. iOS IPA and over-the-air updates are on [Releases](https://github.com/Rico-Rodriguez/critter-clash/releases).
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-D4FF00?style=for-the-badge&labelColor=0d1117&color=D4FF00"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Cloud%20%26%20Full--Stack-ffffff?style=for-the-badge&labelColor=0d1117&color=ffffff"/>
-</div>
+**[HUM](https://github.com/Rico-Rodriguez/open-ev-sounds)** — Open-source EV engine sounds in the browser. Procedural Web Audio, no account, MIT licensed. [Live site](https://rico-rodriguez.github.io/open-ev-sounds/).
 
-<br>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=2&section=header"/>
-<br>
+**[Maestro AI](https://github.com/Rico-Rodriguez/maestro-ai)** — A music intelligence app for scores and practice. [Live site](https://rico-rodriguez.github.io/maestro-ai/).
 
----
+**[Matter Siege](https://github.com/Rico-Rodriguez/matter-siege)** — A browser 2.5D physics duel: fortify a material tower, forge a shot, and collapse the rival core. [Live site](https://rico-rodriguez.github.io/matter-siege/).
 
-## ⚡ Stack
+**[Siltlands](https://github.com/Rico-Rodriguez/procedural-snow-world)** — A procedural snow laboratory in the browser (TypeScript, Babylon.js, WebGPU). [Pages](https://rico-rodriguez.github.io/procedural-snow-world/).
 
-<div align="center">
+**[IntroHater](https://github.com/Rico-Rodriguez/IntroHater)** — A Stremio addon that skips intros by rebuilding the HLS playlist. Archived, but the source and [site](https://rico-rodriguez.github.io/IntroHater/) are public.
 
-**Languages**
+**[EN→KO Subs](https://github.com/Rico-Rodriguez/en2ko-subs)** — A Stremio subtitles addon that translates the best English track into Korean on demand.
 
-<img src="https://skillicons.dev/icons?i=java,ts,python,cs&theme=dark&perline=8"/>
+## Also
 
-**Frontend & Backend**
-
-<img src="https://skillicons.dev/icons?i=react,angular,nodejs,spring&theme=dark&perline=8"/>
-
-**Cloud, DevOps & Tools**
-
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,github,git&theme=dark&perline=8"/>
-
-</div>
-
----
-
-## 🚀 Featured Work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ Introhater</h3>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square"/>
-      <br><br>
-      The anti-small-talk engine. A real-time communication platform designed to strip out the noise and get straight to the point.
-      <br><br>
-      <kbd>🟢 Live in Production</kbd>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏛️ Federal Financial Engine</h3>
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white"/>
-      <br><br>
-      Enterprise portal handling <strong>177,000+ policy quotes</strong> in Year 1. Architected for absolute zero-downtime reliability under heavy federal transaction loads.
-      <br><br>
-      <kbd>📈 Massive premium growth · Year 1</kbd>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☁️ Cloud Modernization</h3>
-      <img src="https://img.shields.io/badge/AWS_GovCloud-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
-      <img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white"/>
-      <img src="https://img.shields.io/badge/API_Gateway-FF4F8B?style=flat-square&logo=amazonapigateway&logoColor=white"/>
-      <br><br>
-      Ripped out on-prem federal monoliths and rebuilt them as scalable serverless architecture. 100% feature parity, strict security compliance, zero regression.
-      <br><br>
-      <kbd>✅ 100% Feature Parity Achieved</kbd>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌍 Global Microservices</h3>
-      <img src="https://img.shields.io/badge/Azure_Functions-0062AD?style=flat-square&logo=microsoftazure&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Cosmos_DB-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
-      <br><br>
-      Cloud-native microservices designed for high-traffic global demand. Independently deployable services with highly scalable RESTful architecture.
-      <br><br>
-      <kbd>🌐 Multi-Region Global Deployment</kbd>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🎯 Engineering Focus
-
-```
-  Systems Design          Cloud Architecture       Security Compliance
-  SDLC Optimization       CI/CD Pipelines          Serverless Infrastructure
-  Automated Testing       Zero-Downtime Deploys    Legacy Modernization
-```
-
----
-
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=60&text=Open%20to%20new%20missions.%20Always%20shipping.&fontSize=18&fontColor=444444&fontAlign=50&fontAlignY=50&animation=fadeIn"/>
-</div>
+- [librescore-ipa-bot](https://github.com/Rico-Rodriguez/librescore-ipa-bot) — GitHub Actions bot that builds a sideloadable LibreScore iOS IPA.
+- [HermesEnabler](https://github.com/Rico-Rodriguez/HermesEnabler) — Fork in progress, aimed at a Feather-compatible IPA of HermesEnabler 2.
