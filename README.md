@@ -1,24 +1,15 @@
 # Rico Rodriguez
 
-Software engineer. I build and ship my own products — games, audio tools, and small web apps.
+Software engineer. I build and ship my own products.
 
 ## Featured projects
 
-**[Gravelight](https://github.com/Rico-Rodriguez/critter-clash)** — A portrait, one-thumb action game for phones, built in Godot 4.7. Short hunts, Diablo-style loot, and Old School RuneScape skills. The repo is still named `critter-clash`. iOS IPA and over-the-air updates are on [Releases](https://github.com/Rico-Rodriguez/critter-clash/releases).
+**[IntroHater](https://github.com/introhaterapp/IntroHater)** — A community skip-segment database and API for skipping intros, recaps, and credits: 360,000+ segments across 100,000+ episodes and 5,500+ shows. Browser extension live on Chrome and Firefox, addons and plugins for Stremio, Jellyfin, Emby, and Kodi, and a public API with keys. [introhater.com](https://introhater.com)
 
-**[HUM](https://github.com/Rico-Rodriguez/open-ev-sounds)** — Open-source EV engine sounds in the browser. Procedural Web Audio, no account, MIT licensed. [Live site](https://rico-rodriguez.github.io/open-ev-sounds/).
+**[Plugpass](https://github.com/Rico-Rodriguez/plugpass)** — A fully local testing tool for MCP servers. One command, `npx plugpass check -- <server>`, checks launch, stream hygiene, handshake, tool schemas, a real-model eval, and host behavior profiles, and reports which layer broke. Published on npm. [plugpass.ricommit.com](https://plugpass.ricommit.com)
 
-**[Maestro AI](https://github.com/Rico-Rodriguez/maestro-ai)** — A music intelligence app for scores and practice. [Live site](https://rico-rodriguez.github.io/maestro-ai/).
+**[Helperpass](https://github.com/Rico-Rodriguez/ricommit)** — Backstage machinery for personal AI agents: it lets a person's own agent run their other AI helpers through recipes with hard round caps, a disagreement view, and a decision log. Formerly named Ricommit. [helperpass.ricommit.com](https://helperpass.ricommit.com)
 
-**[Matter Siege](https://github.com/Rico-Rodriguez/matter-siege)** — A browser 2.5D physics duel: fortify a material tower, forge a shot, and collapse the rival core. [Live site](https://rico-rodriguez.github.io/matter-siege/).
+**[tensorfold-qwen4-ios](https://github.com/Rico-Rodriguez/tensorfold-qwen4-ios)** — My fork of TensorFold that runs Qwen4-35B-A3B locally on an iPhone through MoE expert streaming, at about 11 tokens per second on an iPhone 17 Pro.
 
-**[Siltlands](https://github.com/Rico-Rodriguez/procedural-snow-world)** — A procedural snow laboratory in the browser (TypeScript, Babylon.js, WebGPU). [Pages](https://rico-rodriguez.github.io/procedural-snow-world/).
-
-**[IntroHater](https://github.com/Rico-Rodriguez/IntroHater)** — A Stremio addon that skips intros by rebuilding the HLS playlist. Archived, but the source and [site](https://rico-rodriguez.github.io/IntroHater/) are public.
-
-**[EN→KO Subs](https://github.com/Rico-Rodriguez/en2ko-subs)** — A Stremio subtitles addon that translates the best English track into Korean on demand.
-
-## Also
-
-- [librescore-ipa-bot](https://github.com/Rico-Rodriguez/librescore-ipa-bot) — GitHub Actions bot that builds a sideloadable LibreScore iOS IPA.
-- [HermesEnabler](https://github.com/Rico-Rodriguez/HermesEnabler) — Fork in progress, aimed at a Feather-compatible IPA of HermesEnabler 2.
+**[Glimmie](https://github.com/Rico-Rodriguez/Glimmie)** — A kids' app I built solo and continue to develop myself.
